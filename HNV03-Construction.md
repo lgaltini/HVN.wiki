@@ -16,8 +16,10 @@
 
 Sistema Operacional em Inglês:
 Set-NetFirewallRule -DisplayGroup "Windows Management Instrumentation (WMI)" -Enabled True
+
 Set-NetFirewallRule -DisplayGroup "Remote Event Log Management" -Enabled True
 Set-NetFirewallRule -DisplayGroup "Remote Service Management" -Enabled True
+
 Set-NetFirewallRule -DisplayGroup "File and Printer Sharing" -Enabled True
 Set-NetFirewallRule -DisplayGroup "Remote Scheduled Tasks Management" -Enabled True
 Set-NetFirewallRule -DisplayGroup "Performance Logs and Alerts" -Enabled True
